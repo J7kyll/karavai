@@ -1,0 +1,5 @@
+project_id = "fooddelivery"
+
+[functions.fooddelivery]
+entrypoint = "./functions/fooddelivery/index.js"
+verify_jwt = true
